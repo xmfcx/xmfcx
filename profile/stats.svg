@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mete Fatih C&#305;r&#305;t&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 68, Total Commits  (last year) : 1347, Total PRs: 1364, Total PRs Merged: 1203, Merged PRs Percentage: 88.20, Total PRs Reviewed: 574, Total Issues: 268, Total Discussions Started: 151, Total Discussions Answered: 14, Contributed to (last year): 89</desc>
+        <desc id="descId">Total Stars Earned: 68, Total Commits  (last year) : 1350, Total PRs: 1365, Total PRs Merged: 1204, Merged PRs Percentage: 88.21, Total PRs Reviewed: 574, Total Issues: 268, Total Discussions Started: 151, Total Discussions Answered: 14, Contributed to (last year): 87</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 38.8642124885424;
+        stroke-dashoffset: 38.855926562550756;
       }
     }
   
@@ -191,7 +191,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >1.3k</text>
+      >1.4k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -236,7 +236,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >88.20 %</text>
+      >88.21 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -311,7 +311,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >89</text>
+      >87</text>
     </g>
   </g>
     </svg>
